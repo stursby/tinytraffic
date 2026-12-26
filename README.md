@@ -22,6 +22,9 @@ DuckDB file, no cookies.
 
 ## Quick start
 
+For an alternative to hosting the Go server, see [Cloudflare Workers and D1](cloudflare/README.md).
+Both deployments build the same tracker and dashboard.
+
 With Docker:
 
 ```sh

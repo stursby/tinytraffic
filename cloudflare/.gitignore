@@ -1,0 +1,6 @@
+public/
+dist/
+.cloudflare/
+.wrangler/
+.dev.vars*
+.env*
